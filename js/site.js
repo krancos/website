@@ -210,7 +210,7 @@
       '<img class="nav__logo" src="' + LOGO + '" alt="" width="34" height="34">' +
       "Krancos</div>" +
       '<p class="footer__blurb">Le dépistage précoce du cancer de la peau, ' +
-      "rendu accessible dans chaque pharmacie de quartier.</p>" +
+      "près de chez vous.</p>" +
       "</div>" +
       // Produit
       "<div><p class=\"footer__colTitle\">Produit</p><ul class=\"footer__list\">" +
