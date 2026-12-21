@@ -699,6 +699,14 @@ select {
   border: 0;
 }
 
+.demoVideo iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
